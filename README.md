@@ -19,21 +19,20 @@ Landing ed Emergency. Nel simulatore il tasto `P`/`p` passa alla modalità
 successiva. Questa differenza riguarda il simulatore; non dimostra la fedeltà
 all'hardware, il corretto funzionamento del firmware o la precisione dei tempi.
 
-## Collegamento seriale con Developer Workspace
+## Collegamento seriale al Developer Workspace (storico)
 
-Per [Homelab #1265](https://github.com/skunklabs-uk/homelab/issues/1265), il
-collegamento usa un incarico vincolato a repository e thread, branch/head dello
-snapshot e prompt versionato. Il consumer lavora in modo seriale e il child
-restituisce un report; il coordinatore verifica il risultato e registra il
-`RETURN`. Eventuale applicazione della proposta e merge restano passaggi del
-parent su una normale PR. Lo snapshot senza parent non viene integrato.
+**Stato: Archived.** Il collegamento seriale è stato ritirato
+([Homelab #1505](https://github.com/skunklabs-uk/homelab/issues/1505)).
+Per gli incarichi correnti, consultare la
+[roadmap di Agent OS](https://github.com/skunklabs-uk/agent-os/blob/main/ROADMAP.md).
+
+L’adozione documentale di [Homelab #1265](https://github.com/skunklabs-uk/homelab/issues/1265)
+riguardava la consegna di un report su uno snapshot isolato, distinta
+dall’eventuale applicazione della proposta e dal merge.
 
 Il report non ha eseguito firmware, build o installazioni. La successiva
 verifica browser del simulatore è descritta sotto; la prova Node con timer
 sostituiti non è stata usata come evidenza browser o di timing reale.
-
-Per il protocollo del collegamento, consultare il [runbook Developer
-Workspace](https://github.com/skunklabs-uk/developer-workspace/blob/main/docs/WORKSPACE-HANDOFF.md).
 
 ## Verifica della preview HTML
 
@@ -64,6 +63,4 @@ DNS, Access e il solo ingresso tunnel temporaneo sono stati rimossi;
 lo state OpenTofu e le fonti operative sono aggiornati. Il workflow,
 Dockerfile e ignore temporanei sono ritirati; artifact e prove sono
 conservati. Il branch temporaneo segue il lifecycle della PR di closeout.
-L’utente è stato avvisato prima del teardown. Il
-[README runtime Homelab](https://github.com/skunklabs-uk/homelab/blob/main/gitops/apps/developer-workspace/README.md)
-resta il riferimento per il collegamento seriale.
+L’utente è stato avvisato prima del teardown.
